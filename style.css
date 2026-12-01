@@ -144,16 +144,18 @@ main a {
   font-weight: bold;
 }
 
-main section#competence,
-main section#competences,
-main section#mes-competences,
-main section.competence,
-main section.competences,
-main section#apropos,
-main section#a-propos,
-main section#about,
-main section.apropos,
-main section.a-propos {
+main section:is(
+  #competence,
+  #competences,
+  #mes-competences,
+  .competence,
+  .competences,
+  #apropos,
+  #a-propos,
+  #about,
+  .apropos,
+  .a-propos
+) {
   position: relative;
   flex: 1 1 calc(50% - 2rem);
   max-width: 900px;
@@ -165,16 +167,12 @@ main section.a-propos {
   text-align: left;
 }
 
-main section#apropos::before,
-main section#a-propos::before,
-main section#about::before,
-main section.apropos::before,
-main section.a-propos::before,
-main section#competence::before,
-main section#competences::before,
-main section#mes-competences::before,
-main section.competence::before,
-main section.competences::before {
+
+main section:is(
+  #apropos, #a-propos, #about, .apropos, .a-propos,
+  #competence, #competences, #mes-competences,
+  .competence, .competences
+)::before {
   position: absolute;
   inset: 0 0 auto;
   padding: 0.55rem 1rem;
@@ -188,32 +186,32 @@ main section.competences::before {
   text-align: left;
 }
 
-main section#apropos::before,
-main section#a-propos::before,
-main section#about::before,
-main section.apropos::before,
-main section.a-propos::before {
+main section:is(
+  #apropos, #a-propos, #about, .apropos, .a-propos
+)::before {
   content: "À PROPOS DE MOI";
 }
 
-main section#competence::before,
-main section#competences::before,
-main section#mes-competences::before,
-main section.competence::before,
-main section.competences::before {
+main section:is(
+  #competence, #competences, #mes-competences,
+  .competence, .competences
+)::before {
   content: "MES COMPÉTENCES";
 }
 
-main section#competence li,
-main section#competences li,
-main section#mes-competences li,
-main section.competence li,
-main section.competences li {
+main section:is(
+  #competence,
+  #competences,
+  #mes-competences,
+  .competence,
+  .competences
+) li {
   margin: 0.5rem 0;
   border: 2px solid #222;
   background: #fffdf4;
   box-shadow: 3px 3px 0 #222;
 }
+
 
 @media (max-width: 768px) {
   header,
@@ -230,16 +228,20 @@ main section.competences li {
   }
 
   .ma-colonne,
-  main section#competence,
-  main section#competences,
-  main section#mes-competences,
-  main section.competence,
-  main section.competences,
-  main section#apropos,
-  main section#a-propos,
-  main section#about,
-  main section.apropos,
-  main section.a-propos {
+  main section:is(
+    #competence,
+    #competences,
+    #mes-competences,
+    .competence,
+    .competences
+  ),
+  main section:is(
+    #apropos,
+    #a-propos,
+    #about,
+    .apropos,
+    .a-propos
+  ) {
     width: 100%;
     flex-basis: 100%;
   }
