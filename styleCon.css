@@ -66,8 +66,8 @@ header {
   background: #000;
   color: #fff;
   text-align: center;
-  font-family: "monsterific-bb", sans-serif;
-  font-weight: 400;
+  font-family: "dunkel-sans-medium", sans-serif;
+  font-weight: 900;
   font-style: normal;
 }
 
@@ -267,9 +267,9 @@ footer section#contact-rapide::before {
   border-bottom: 3px solid #222;
   background: #243d8f;
   color: #fff;
-  font-family: "superpop-variable", sans-serif;
-  font-size: 1rem;
-  font-weight: bold;
+  font-family: "dunkel-sans-medium", sans-serif;
+  font-weight: 900;
+  font-style: normal;
   letter-spacing: 0.08em;
   text-align: left;
 }

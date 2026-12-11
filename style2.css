@@ -156,3 +156,22 @@ main a:focus-visible {
   }
 }
 
+footer {
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font-family: "superpop-variable", sans-serif;
+  font-variation-settings: "wght" 200;
+}
+
+footer section[id="contact-rapide"] {
+  margin: 5px 0;
+  text-align: center;
+}
+
+footer img {
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
